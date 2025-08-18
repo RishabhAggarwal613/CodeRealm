@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: 222 47% 6%;
+  --foreground: 210 40% 98%;
+  --muted: 215 27% 16%;
+  --border: 215 27% 20%;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.bg-background { background-color: hsl(var(--background)); }
+.text-foreground { color: hsl(var(--foreground)); }
+.text-muted-foreground { color: hsl(215 16% 70%); }
+.bg-muted { background-color: hsl(var(--muted)); }
+.border { border-color: hsl(var(--border)); }
+
+/* globals.css */
+@keyframes cr-spin { to { transform: translate(-50%, 0) rotate(360deg); } }
+@keyframes cr-float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@keyframes cr-caret { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+@keyframes cr-glow { 0%,100% { transform: scale(1); opacity:.6 } 50% { transform: scale(1.25); opacity:1 } }
