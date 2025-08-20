@@ -10,16 +10,6 @@ import {
   X as CloseIcon,
 } from "lucide-react";
 
-/**
- * Toast (glass + colorful, black theme)
- *
- * Props:
- * - type: "info" | "success" | "error" | "warning" | "loading"
- * - onClose?: () => void
- * - duration?: number (ms, auto-dismiss; ignored for loading)
- * - action?: { label: string, onClick: () => void }
- * - children: ReactNode (message)
- */
 export default function Toast({
   type = "info",
   onClose,

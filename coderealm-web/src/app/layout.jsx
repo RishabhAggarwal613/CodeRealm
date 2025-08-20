@@ -5,7 +5,7 @@ import Footer from "@/components/layout/Footer.jsx";
 import Providers from "./providers.jsx";
 
 export const metadata = {
-  title: "CodeRelm",
+  title: "CodeRealm",
   icons: {
     icon: [
       { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },

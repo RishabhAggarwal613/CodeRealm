@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.CodeRealm</groupId>
-	<artifactId>coderealm-Server</artifactId>
+	<artifactId>coderealm-server</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>coderealm-Server</name>
+	<name>coderealm-server</name>
 	<description>Collabarative Coding Platform Backend</description>
 	<url/>
 	<licenses>
