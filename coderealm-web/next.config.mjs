@@ -24,9 +24,6 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   compress: true,
-  experimental: {
-    turbopack: true,
-  },
 
   // Allow remote images (tighten as needed or set NEXT_IMAGE_DOMAINS)
   images: {

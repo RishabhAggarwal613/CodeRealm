@@ -17,11 +17,14 @@ export const metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/site.webmanifest",
-  themeColor: "#0B0F1A",
   other: {
     "msapplication-TileColor": "#0B0F1A",
     "msapplication-config": "/browserconfig.xml",
   },
+};
+
+export const viewport = {
+  themeColor: "#0B0F1A",
 };
 
 export default function RootLayout({ children }) {

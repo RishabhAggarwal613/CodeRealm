@@ -91,7 +91,7 @@ export default function JoinRoomForm() {
               type="button"
               variant="secondary"
               onClick={pasteFromClipboard}
-              disabled={busy || !("clipboard" in navigator)}
+              disabled={busy || (typeof navigator !== "undefined" && !("clipboard" in navigator))}
               className="gap-1 hidden sm:inline-flex"
               title="Paste from clipboard"
             >
